@@ -1,0 +1,22 @@
+img{
+    width: 250px;
+    height: 250px;
+} 
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1{
+    color:yellow;
+}
+
+h2{
+    color:green;
+}
+
+h3{
+    color:blue;
+}

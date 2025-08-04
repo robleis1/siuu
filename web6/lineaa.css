@@ -1,0 +1,27 @@
+img{
+    width: 250px;
+    height: 250px;
+} 
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1{
+    color:rgb(0, 167, 255);
+}
+
+h2{
+    color:brown;
+}
+
+h3{
+    color:red;
+}
+
+.imagen{
+    width: 500px;
+    height: 300px;
+}
